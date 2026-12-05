@@ -1,0 +1,24 @@
+# Settings for one training run on Dominoes.
+# Any of seed, p, core, epochs can be overridden on the command line:
+#   python src/train.py --config config/dominoes.yaml --p 0.99 --seed 1
+
+name: null          # run folder name; null = built from the settings below
+seed: 0             # weight initialisation, batch order, and the training-set draw
+
+data:
+  root: data        # where CIFAR-10 and MNIST live (relative to the project folder)
+  p: 0.95           # training spurious correlation strength; plan: 0.9, 0.95, 0.99
+  core: cifar       # which half determines the label: cifar (main) or mnist (swap)
+  eval_seed: 0      # builds val and test; keep fixed so every run is scored on the same images
+
+model:
+  stem: cifar       # 3x3 first convolution, no downsampling (for 64x32 images)
+  width: 64         # 64 = the real ResNet-18
+
+train:
+  epochs: 30
+  batch_size: 128
+  lr: 0.05          # starting learning rate; decays to 0 on a cosine schedule
+  momentum: 0.9
+  weight_decay: 0.0005
+  exit_weights: [1.0, 1.0, 1.0, 1.0]   # weight of each exit's loss in the total

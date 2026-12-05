@@ -1,0 +1,84 @@
+{
+  "schema_version": 2,
+  "name": "dominoes_core-cifar_p0.95_seed0",
+  "dataset": "dominoes",
+  "p": 0.95,
+  "seed": 0,
+  "config_hash": "c5bc062680e326904b2454dae8e5fbf6490b55478ceee84b1053eb75ebac0c69",
+  "train_config_hash": "d23810acc323b85a21c1350a4344c247ef4d297bb45b76dc1c0692b797656dc8",
+  "git_commit": null,
+  "git_dirty": null,
+  "wall_time_s": null,
+  "train_loop_s": 1369.6,
+  "num_exits": 4,
+  "num_classes": 2,
+  "exit_cost": [
+    0.2756140620158515,
+    0.517321012714405,
+    0.7587338597994968,
+    1.0
+  ],
+  "splits": [
+    "train",
+    "val",
+    "test"
+  ],
+  "core": "cifar",
+  "eval_seed": 0,
+  "macs": {
+    "backbone": [
+      306839552,
+      575930368,
+      844693504,
+      1113292800
+    ],
+    "head": [
+      128,
+      256,
+      512,
+      1024
+    ],
+    "cumulative": [
+      306839680,
+      575930752,
+      844694400,
+      1113294720
+    ],
+    "fraction": [
+      0.2756140620158515,
+      0.517321012714405,
+      0.7587338597994968,
+      1.0
+    ]
+  },
+  "train_logits_source": "recomputed from model.pt in eval mode at conversion",
+  "converted_from": {
+    "source": "/Users/aaron/code_projects/NN_Project/runs/dominoes_core-cifar_p0.95_seed0",
+    "device": "mps",
+    "logit_atol": 0.001,
+    "val": {
+      "n": 2000,
+      "labels_match": true,
+      "max_abs_logit_diff": 0.0,
+      "pred_agreement": 1.0
+    },
+    "test": {
+      "n": 1960,
+      "labels_match": true,
+      "max_abs_logit_diff": 0.0,
+      "pred_agreement": 1.0
+    },
+    "verified": true,
+    "seconds": 20.5
+  },
+  "original_provenance": {
+    "time_utc": "2026-10-08T01:43:33+00:00",
+    "device": "mps",
+    "torch": "2.14.1",
+    "numpy": "2.4.6",
+    "python": "3.11.17",
+    "platform": "macOS-15.1.1-arm64-arm-64bit",
+    "commit": null,
+    "dirty": null
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "/Users/aaron/code_projects/NN_Project/runs/dominoes_core-cifar_p0.95_seed1",
+  "device": "mps",
+  "logit_atol": 0.001,
+  "val": {
+    "n": 2000,
+    "labels_match": true,
+    "max_abs_logit_diff": 0.0,
+    "pred_agreement": 1.0
+  },
+  "test": {
+    "n": 1960,
+    "labels_match": true,
+    "max_abs_logit_diff": 0.0,
+    "pred_agreement": 1.0
+  },
+  "verified": true,
+  "seconds": 19.7
+}

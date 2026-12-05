@@ -1,0 +1,21 @@
+2026-11-22 17:56:50 START dominoes_core-cifar_p0.99_seed0  args: --p 0.99 --seed 0
+2026-11-22 18:21:42 END   dominoes_core-cifar_p0.99_seed0  exit=0  seconds=1492
+2026-11-22 18:21:42 START dominoes_core-cifar_p0.9_seed0  args: --p 0.9 --seed 0
+2026-11-22 18:45:45 END   dominoes_core-cifar_p0.9_seed0  exit=0  seconds=1443
+2026-11-22 18:45:45 START dominoes_core-cifar_p0.8_seed0  args: --p 0.8 --seed 0
+2026-11-22 19:35:36 END   dominoes_core-cifar_p0.8_seed0  exit=0  seconds=2991
+2026-11-22 19:35:36 START dominoes_core-cifar_p0.99_seed1  args: --p 0.99 --seed 1
+2026-11-22 20:00:52 END   dominoes_core-cifar_p0.99_seed1  exit=0  seconds=1516
+2026-11-22 20:00:52 START dominoes_core-cifar_p0.9_seed1  args: --p 0.9 --seed 1
+2026-11-22 20:26:49 END   dominoes_core-cifar_p0.9_seed1  exit=0  seconds=1557
+2026-11-22 20:26:49 START dominoes_core-cifar_p0.8_seed1  args: --p 0.8 --seed 1
+2026-11-22 20:53:34 END   dominoes_core-cifar_p0.8_seed1  exit=0  seconds=1605
+2026-11-22 20:53:34 START dominoes_core-cifar_p0.99_seed2  args: --p 0.99 --seed 2
+2026-11-22 21:19:35 END   dominoes_core-cifar_p0.99_seed2  exit=0  seconds=1561
+2026-11-22 21:19:35 START dominoes_core-cifar_p0.9_seed2  args: --p 0.9 --seed 2
+2026-11-22 21:43:44 END   dominoes_core-cifar_p0.9_seed2  exit=0  seconds=1449
+2026-11-22 21:43:44 START dominoes_core-cifar_p0.8_seed2  args: --p 0.8 --seed 2
+2026-11-22 22:07:54 END   dominoes_core-cifar_p0.8_seed2  exit=0  seconds=1450
+2026-11-22 22:07:54 START dominoes_core-cifar_p0.95_seed0_dynamics  args: --seed 0 --name dominoes_core-cifar_p0.95_seed0_dynamics --checkpoint-frac 0.1
+2026-11-22 22:07:56 END   dominoes_core-cifar_p0.95_seed0_dynamics  exit=1  seconds=2
+2026-11-22 22:07:56 QUEUE DONE

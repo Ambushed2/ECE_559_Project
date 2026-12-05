@@ -1,0 +1,37 @@
+{
+  "run": "/Users/aaron/code_projects/NN_Project/runs/v2/dominoes_core-cifar_p0.99_seed1",
+  "checkpoint": "/Users/aaron/code_projects/NN_Project/runs/v2/dominoes_core-cifar_p0.99_seed1/model.pt",
+  "device": "cpu",
+  "splits": {
+    "train": {
+      "n": 8000,
+      "max_abs_logit_diff": 3.7670135498046875e-05,
+      "feature_dims": [
+        64,
+        128,
+        256,
+        512
+      ]
+    },
+    "val": {
+      "n": 2000,
+      "max_abs_logit_diff": 2.956390380859375e-05,
+      "feature_dims": [
+        64,
+        128,
+        256,
+        512
+      ]
+    },
+    "test": {
+      "n": 1960,
+      "max_abs_logit_diff": 3.62396240234375e-05,
+      "feature_dims": [
+        64,
+        128,
+        256,
+        512
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Worst-group test accuracy (WGA) of the full network, and of confidence (conf) and compute-matched random (rand) routing at budgets 0.35, 0.50 and 0.65 of full compute (thresholds chosen on val-B). Gain = conf $-$ rand. Mean (gain: $\pm$ 95\% t-interval) over 3 seeds.}
+\label{tab:wga}
+\begin{tabular}{lcccccccccc}
+\toprule
+$p$ & full net WGA & conf 0.35 & rand 0.35 & gain 0.35 & conf 0.50 & rand 0.50 & gain 0.50 & conf 0.65 & rand 0.65 & gain 0.65 \\
+\midrule
+0.800000 & 0.873 $\pm$ 0.020 & 0.856 & 0.817 & 0.040 $\pm$ 0.008 & 0.874 & 0.835 & 0.039 $\pm$ 0.020 & 0.873 & 0.852 & 0.022 $\pm$ 0.011 \\
+0.900000 & 0.678 $\pm$ 0.095 & 0.639 & 0.571 & 0.068 $\pm$ 0.021 & 0.678 & 0.616 & 0.062 $\pm$ 0.057 & 0.680 & 0.656 & 0.023 $\pm$ 0.056 \\
+0.950000 & 0.472 $\pm$ 0.146 & 0.397 & 0.337 & 0.060 $\pm$ 0.022 & 0.463 & 0.381 & 0.082 $\pm$ 0.025 & 0.471 & 0.424 & 0.047 $\pm$ 0.027 \\
+0.990000 & 0.019 $\pm$ 0.051 & 0.013 & 0.007 & 0.006 $\pm$ 0.036 & 0.016 & 0.010 & 0.007 $\pm$ 0.035 & 0.018 & 0.012 & 0.006 $\pm$ 0.029 \\
+\bottomrule
+\end{tabular}
+\end{table}

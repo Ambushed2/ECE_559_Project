@@ -1,0 +1,58 @@
+{
+  "schema_version": 2,
+  "name": "dominoes_core-cifar_p0.99_seed0",
+  "dataset": "dominoes",
+  "p": 0.99,
+  "seed": 0,
+  "config_hash": "ab7867744a56f1bf619f64baae8b6c2f7862833e6416786bcbf0c2bd5a8348b3",
+  "train_config_hash": "d23810acc323b85a21c1350a4344c247ef4d297bb45b76dc1c0692b797656dc8",
+  "git_commit": "e7e669191eac5779fd6185ccbcdadd9828b01b3c",
+  "git_dirty": false,
+  "wall_time_s": 1490.3,
+  "num_exits": 4,
+  "num_classes": 2,
+  "exit_cost": [
+    0.2756140620158515,
+    0.517321012714405,
+    0.7587338597994968,
+    1.0
+  ],
+  "splits": [
+    "train",
+    "val",
+    "test"
+  ],
+  "checkpoint_epochs": [],
+  "macs": {
+    "backbone": [
+      306839552,
+      575930368,
+      844693504,
+      1113292800
+    ],
+    "head": [
+      128,
+      256,
+      512,
+      1024
+    ],
+    "cumulative": [
+      306839680,
+      575930752,
+      844694400,
+      1113294720
+    ],
+    "fraction": [
+      0.2756140620158515,
+      0.517321012714405,
+      0.7587338597994968,
+      1.0
+    ]
+  },
+  "time_utc": "2026-11-23T00:21:41+00:00",
+  "device": "mps",
+  "torch": "2.14.1",
+  "numpy": "2.4.6",
+  "python": "3.11.17",
+  "platform": "macOS-15.1.1-arm64-arm-64bit"
+}

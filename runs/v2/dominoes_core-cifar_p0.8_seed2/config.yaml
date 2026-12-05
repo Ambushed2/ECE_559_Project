@@ -1,0 +1,21 @@
+name: dominoes_core-cifar_p0.8_seed2
+seed: 2
+data:
+  root: data
+  p: 0.8
+  core: cifar
+  eval_seed: 0
+model:
+  stem: cifar
+  width: 64
+train:
+  epochs: 30
+  batch_size: 128
+  lr: 0.05
+  momentum: 0.9
+  weight_decay: 0.0005
+  exit_weights:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0

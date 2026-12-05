@@ -1,0 +1,36 @@
+/Users/aaron/code_projects/NN_Project/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+run: dominoes_core-cifar_p0.99_seed2   device: mps
+train 8000  groups [3960, 40, 40, 3960]   val 2000   test 1960
+MACs per exit (millions): [306.8, 575.9, 844.7, 1113.3]  as a fraction of the full network: [0.276, 0.517, 0.759, 1.0]
+epoch   1/30    65.8s  loss 1.0276  val acc/exit 0.497 0.500 0.500 0.500  val worst-group/exit 0.000 0.000 0.000 0.000
+epoch   2/30    67.3s  loss 0.4108  val acc/exit 0.498 0.498 0.508 0.525  val worst-group/exit 0.004 0.004 0.000 0.000
+epoch   3/30    67.5s  loss 0.3157  val acc/exit 0.502 0.503 0.499 0.500  val worst-group/exit 0.002 0.002 0.004 0.002
+epoch   4/30    66.6s  loss 0.2835  val acc/exit 0.500 0.498 0.499 0.500  val worst-group/exit 0.002 0.002 0.000 0.000
+epoch   5/30    48.8s  loss 0.2688  val acc/exit 0.501 0.509 0.507 0.502  val worst-group/exit 0.004 0.002 0.000 0.000
+epoch   6/30    50.0s  loss 0.2717  val acc/exit 0.498 0.519 0.508 0.504  val worst-group/exit 0.002 0.000 0.000 0.000
+epoch   7/30    49.5s  loss 0.2602  val acc/exit 0.504 0.500 0.499 0.500  val worst-group/exit 0.002 0.002 0.000 0.000
+epoch   8/30    49.7s  loss 0.2443  val acc/exit 0.501 0.498 0.500 0.500  val worst-group/exit 0.002 0.000 0.000 0.000
+epoch   9/30    50.4s  loss 0.2467  val acc/exit 0.536 0.501 0.499 0.500  val worst-group/exit 0.000 0.004 0.000 0.000
+epoch  10/30    50.2s  loss 0.2486  val acc/exit 0.499 0.500 0.499 0.500  val worst-group/exit 0.002 0.004 0.000 0.000
+epoch  11/30    49.3s  loss 0.2405  val acc/exit 0.511 0.503 0.507 0.504  val worst-group/exit 0.002 0.002 0.000 0.000
+epoch  12/30    50.1s  loss 0.2358  val acc/exit 0.500 0.506 0.506 0.511  val worst-group/exit 0.000 0.000 0.000 0.000
+epoch  13/30    64.7s  loss 0.2287  val acc/exit 0.519 0.501 0.500 0.500  val worst-group/exit 0.002 0.002 0.000 0.000
+epoch  14/30    49.7s  loss 0.2248  val acc/exit 0.542 0.541 0.541 0.532  val worst-group/exit 0.002 0.000 0.000 0.000
+epoch  15/30    46.1s  loss 0.2333  val acc/exit 0.502 0.500 0.500 0.500  val worst-group/exit 0.002 0.000 0.000 0.000
+epoch  16/30    47.4s  loss 0.2150  val acc/exit 0.504 0.503 0.500 0.501  val worst-group/exit 0.004 0.004 0.000 0.000
+epoch  17/30    48.2s  loss 0.2159  val acc/exit 0.500 0.505 0.502 0.500  val worst-group/exit 0.002 0.004 0.004 0.004
+epoch  18/30    48.3s  loss 0.2044  val acc/exit 0.506 0.503 0.503 0.502  val worst-group/exit 0.004 0.002 0.000 0.000
+epoch  19/30    47.9s  loss 0.1995  val acc/exit 0.507 0.504 0.503 0.507  val worst-group/exit 0.004 0.004 0.000 0.000
+epoch  20/30    48.4s  loss 0.1968  val acc/exit 0.501 0.501 0.499 0.501  val worst-group/exit 0.006 0.006 0.004 0.006
+epoch  21/30    47.9s  loss 0.1869  val acc/exit 0.513 0.542 0.516 0.522  val worst-group/exit 0.006 0.000 0.018 0.054
+epoch  22/30    47.7s  loss 0.1851  val acc/exit 0.503 0.508 0.505 0.506  val worst-group/exit 0.006 0.004 0.002 0.002
+epoch  23/30    47.6s  loss 0.1745  val acc/exit 0.505 0.500 0.506 0.507  val worst-group/exit 0.004 0.000 0.000 0.000
+epoch  24/30    47.4s  loss 0.1691  val acc/exit 0.501 0.501 0.502 0.504  val worst-group/exit 0.006 0.004 0.002 0.002
+epoch  25/30    48.4s  loss 0.1600  val acc/exit 0.502 0.502 0.504 0.507  val worst-group/exit 0.006 0.002 0.000 0.000
+epoch  26/30    48.7s  loss 0.1597  val acc/exit 0.503 0.503 0.502 0.503  val worst-group/exit 0.004 0.002 0.002 0.002
+epoch  27/30    45.7s  loss 0.1610  val acc/exit 0.502 0.502 0.503 0.505  val worst-group/exit 0.006 0.004 0.002 0.002
+epoch  28/30    45.9s  loss 0.1503  val acc/exit 0.501 0.501 0.502 0.506  val worst-group/exit 0.006 0.004 0.002 0.002
+epoch  29/30    46.6s  loss 0.1460  val acc/exit 0.502 0.501 0.503 0.504  val worst-group/exit 0.006 0.002 0.002 0.000
+epoch  30/30    45.8s  loss 0.1412  val acc/exit 0.501 0.501 0.502 0.504  val worst-group/exit 0.006 0.004 0.002 0.002
+saved to /Users/aaron/code_projects/NN_Project/runs/v2/dominoes_core-cifar_p0.99_seed2

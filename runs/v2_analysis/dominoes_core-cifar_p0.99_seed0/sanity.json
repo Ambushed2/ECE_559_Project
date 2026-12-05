@@ -1,0 +1,49 @@
+{
+  "run": "dominoes_core-cifar_p0.99_seed0",
+  "p": 0.99,
+  "seed": 0,
+  "minority_acc_train": [
+    0.075,
+    0.25,
+    0.65,
+    0.8625
+  ],
+  "minority_acc_test": [
+    0.007142857142857143,
+    0.0326530612244898,
+    0.04387755102040816,
+    0.05
+  ],
+  "n_minority_train": 80,
+  "n_minority_test": 980,
+  "exit4_on_minority": {
+    "g1": {
+      "n": 490,
+      "frac_predicts_label": 0.05714285714285714,
+      "frac_predicts_digit_class": 0.9428571428571428,
+      "frac_predicts_class1": 0.9428571428571428
+    },
+    "g2": {
+      "n": 490,
+      "frac_predicts_label": 0.04285714285714286,
+      "frac_predicts_digit_class": 0.9571428571428572,
+      "frac_predicts_class1": 0.04285714285714286
+    }
+  },
+  "thresholds": {
+    "source": "val-B only: threshold_curve() receives the val-B confidences and nothing else",
+    "n_valB": 1000,
+    "valB_idx_sha256": "fc588354673b08fb58fbb3486be4f56089ec12cae7793705d2ff9b7955baea58",
+    "valA_mask_matches_probes": true
+  },
+  "worst_group_fixed_from_valB": 2,
+  "full_network_group_acc_valB": [
+    0.992,
+    0.056,
+    0.04,
+    1.0
+  ],
+  "decomposition_max_abs_error": 1.5612511283791264e-16,
+  "n_boot": 1000,
+  "boot_seed": 0
+}
